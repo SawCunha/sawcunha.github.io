@@ -26,8 +26,8 @@ const GridProjects = styled(Box)`
 const Button = styled(Link)`
   display: inline-flex;
   align-items: center;
-  background: ${color.primarySoft};
-  color: ${color.onPrimary};
+  background: ${color.action};
+  color: ${color.onFill};
   font-family: ${type.text};
   font-size: 1rem;
   font-weight: 700;
@@ -36,7 +36,7 @@ const Button = styled(Link)`
   border-radius: 0.375rem;
 
   &:hover {
-    background: ${color.primary};
+    background: ${color.actionHover};
   }
 `;
 

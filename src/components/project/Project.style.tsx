@@ -5,7 +5,7 @@ const ProjectCard = styled(Card)`
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
-  background: ${color.surface};
+  background: ${color.card};
   border: 1px solid ${color.hairline};
   border-radius: 0.75rem;
   padding: 1.25rem;
@@ -20,8 +20,8 @@ const GroupChip = styled(Box)`
 `;
 
 const Chip = styled(ChipMUI)`
-  background: ${color.surfaceRaised};
-  color: ${color.primary};
+  background: ${color.chip};
+  color: ${color.primaryText};
   font-family: ${type.text};
   font-size: 0.8125rem;
   font-weight: 500;

@@ -1,0 +1,46 @@
+/*
+ * Combinação v2-32 de Sanzo Wada (A Dictionary of Color Combinations, vol. 2), com o teal
+ * da marca (#80dbd9) no lugar do azul-claro. Tema claro e escuro saem da mesma combinação.
+ */
+:root {
+  /* Marinho que lidera: topo e rodapé, igual nos dois temas. */
+  --lead: #0c1d43;
+  --on-lead: #f3eadd;
+  --on-lead-muted: #acb8cf;
+  --on-lead-accent: #80dbd9;
+  /* Texto sobre as áreas preenchidas de teal ou dourado. */
+  --on-fill: #0b0f18;
+  --secondary: #bc892b;
+
+  color-scheme: light;
+  --background: #fdf6eb;
+  --card: #fffbf6;
+  --chip: #f7ebd8;
+  --hairline: rgba(92, 102, 123, 0.28);
+  --text: #151f32;
+  --text-muted: #5c667b;
+  --primary-text: #03706f;
+  --action: #80dbd9;
+  --action-hover: #96d7d5;
+  --current: #af7d19;
+  --icon-tile: #0c111d;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --background: #0c111d;
+  --card: #171e2c;
+  --chip: #222b3d;
+  --hairline: rgba(172, 184, 207, 0.22);
+  --text: #f3eadd;
+  --text-muted: #acb8cf;
+  --primary-text: #80dbd9;
+  --action: #96d7d5;
+  --action-hover: #80dbd9;
+  --current: #bc892b;
+  --icon-tile: transparent;
+}
+
+body {
+  background: var(--background);
+}

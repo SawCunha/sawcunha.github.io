@@ -8,6 +8,20 @@
     <meta name="description" content="Portfólio do Samuel Cunha" />
     <link rel="apple-touch-icon" href="/logo192.png" />
     <link rel="manifest" href="/manifest.json" />
+    <script>
+      // Escolhe o tema antes da primeira pintura, para a página não piscar.
+      (function () {
+        var mode = null;
+        try {
+          mode = localStorage.getItem('theme');
+        } catch (e) {}
+        if (mode !== 'light' && mode !== 'dark') {
+          mode = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = mode;
+      })();
+    </script>
+    <link rel="preload" href="/fonts/Cunha.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/Figtree.woff2" as="font" type="font/woff2" crossorigin />
     <title>Portfólio SawCunha</title>
   </head>

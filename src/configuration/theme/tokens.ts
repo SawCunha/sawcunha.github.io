@@ -1,29 +1,32 @@
-/**
- * Cores: combinação v2-32 de Sanzo Wada (A Dictionary of Color Combinations, vol. 2),
- * com o teal da marca no lugar do azul-claro. Tons de superfície e texto derivados dela.
- */
+/** Cores dos dois temas. Os valores ficam em src/tokens.css. */
 export const color = {
-  background: '#0c111d',
-  surface: '#171e2c',
-  surfaceRaised: '#222b3d',
-  border: '#60697a',
-  hairline: 'rgba(172, 184, 207, 0.22)',
-  text: '#f3eadd',
-  textMuted: '#acb8cf',
-  /** Marca: links, ícones e botões. */
-  primary: '#80dbd9',
-  primarySoft: '#96d7d5',
-  onPrimary: '#0b0f18',
-  /** Dourado: só o que é atual ou merece destaque. */
-  secondary: '#bc892b',
-  onSecondary: '#0b0f18',
-  /** Marinho: a cor que lidera, em áreas grandes. */
-  lead: '#0c1d43'
+  background: 'var(--background)',
+  card: 'var(--card)',
+  chip: 'var(--chip)',
+  hairline: 'var(--hairline)',
+  text: 'var(--text)',
+  textMuted: 'var(--text-muted)',
+  /** Teal legível como texto: títulos, links e ícones. */
+  primaryText: 'var(--primary-text)',
+  /** Teal como área: botões. */
+  action: 'var(--action)',
+  actionHover: 'var(--action-hover)',
+  /** Dourado: só o que é atual. */
+  secondary: 'var(--secondary)',
+  current: 'var(--current)',
+  onFill: 'var(--on-fill)',
+  /** Fundo atrás dos ícones de skill, feitos para fundo escuro. */
+  iconTile: 'var(--icon-tile)',
+  /** Marinho do topo e do rodapé, igual nos dois temas. */
+  lead: 'var(--lead)',
+  onLead: 'var(--on-lead)',
+  onLeadMuted: 'var(--on-lead-muted)',
+  onLeadAccent: 'var(--on-lead-accent)'
 } as const;
 
-/** Tipografia: Zilla Slab (títulos) e Figtree (texto). Tamanhos crescem com a tela. */
+/** Tipografia: Cunha (títulos, criada para este site) e Figtree (texto). Tamanhos crescem com a tela. */
 export const type = {
-  title: "'Zilla Slab', 'Zilla Slab Fallback', serif",
+  title: "'Cunha', 'Cunha Fallback', sans-serif",
   text: "'Figtree', 'Figtree Fallback', sans-serif",
   caption: '0.875rem',
   body: 'clamp(1rem, 0.9755rem + 0.109vw, 1.062rem)',

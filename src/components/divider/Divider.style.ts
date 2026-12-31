@@ -9,7 +9,7 @@ interface Props {
 }
 
 const DividerStyle = styled(DividerMUI)<DividerProps & Props>`
-  background: ${({ $current }) => ($current === true ? color.secondary : color.hairline)};
+  background: ${({ $current }) => ($current === true ? color.current : color.hairline)};
   ${({ $devicetype }) => ($devicetype === DeviceType.MOBILE ? 'margin-left: 0' : '')};
   ${({ $marginTop }) => ($marginTop === undefined ? '' : `margin-top: ${$marginTop}px`)};
 `;

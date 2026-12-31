@@ -10,14 +10,15 @@ const Container = styled(Paper)`
   max-width: 30rem;
 
   background: transparent;
+  color: ${color.onLead};
 `;
 
 const Name = styled(Typography)<{ component?: ElementType }>`
   font-family: ${type.title};
   font-weight: 700;
   font-size: ${type.display};
-  line-height: 1.1;
-  color: ${color.text};
+  line-height: 1.21;
+  color: ${color.onLead};
 `;
 
 const Office = styled(Typography)`
@@ -25,14 +26,14 @@ const Office = styled(Typography)`
   font-weight: 500;
   font-size: ${type.lead};
   line-height: 1.45;
-  color: ${color.primary};
+  color: ${color.onLeadAccent};
   margin-bottom: 0.75rem;
 `;
 
 const Nickname = styled(Typography)`
   font-family: ${type.text};
   font-size: ${type.caption};
-  color: ${color.textMuted};
+  color: ${color.onLeadMuted};
   margin-top: 0.75rem;
 `;
 

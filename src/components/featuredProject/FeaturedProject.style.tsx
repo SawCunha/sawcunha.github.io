@@ -4,7 +4,7 @@ import { color, type } from '../../configuration/theme';
 const FeaturedCard = styled(Card)`
   display: flex;
   flex-direction: column;
-  background: ${color.surface};
+  background: ${color.card};
   border: 1px solid ${color.hairline};
   border-radius: 0.75rem;
 `;
@@ -51,14 +51,14 @@ const OpenLink = styled(LinkMUI)`
   min-height: 2.75rem;
   padding: 0.5rem 1.25rem;
   border-radius: 0.375rem;
-  background: ${color.primarySoft};
-  color: ${color.onPrimary};
+  background: ${color.action};
+  color: ${color.onFill};
   font-family: ${type.text};
   font-size: 1rem;
   font-weight: 700;
 
   &:hover {
-    background: ${color.primary};
+    background: ${color.actionHover};
   }
 `;
 
@@ -66,7 +66,7 @@ const CodeLink = styled(LinkMUI)`
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
-  color: ${color.primary};
+  color: ${color.primaryText};
   font-family: ${type.text};
   font-size: 1rem;
 `;

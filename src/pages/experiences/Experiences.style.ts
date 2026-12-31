@@ -14,7 +14,7 @@ const GrouText = styled(Box)`
 
 const CurrentBadge = styled(Chip)`
   background: ${color.secondary};
-  color: ${color.onSecondary};
+  color: ${color.onFill};
   height: 1.375rem;
   font-size: 0.8125rem;
   font-weight: 700;

@@ -1,6 +1,7 @@
 import { Link as LinkMUI, styled } from '@mui/material';
 
 const Link = styled(LinkMUI)`
+  color: inherit;
   display: flex;
   flex-wrap: nowrap;
   align-content: space-around;

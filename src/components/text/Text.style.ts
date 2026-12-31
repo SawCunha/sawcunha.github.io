@@ -6,15 +6,15 @@ const Title = styled(Typography)<{ component?: ElementType }>`
   font-family: ${type.title};
   font-weight: 700;
   font-size: ${type.h2};
-  line-height: 1.1;
-  color: ${color.primary};
+  line-height: 1.21;
+  color: ${color.primaryText};
 `;
 
 const SubTitle = styled(Typography)<{ component?: ElementType }>`
   font-family: ${type.title};
   font-weight: 700;
   font-size: ${type.lead};
-  line-height: 1.2;
+  line-height: 1.21;
 `;
 
 const Text = styled(Typography)`

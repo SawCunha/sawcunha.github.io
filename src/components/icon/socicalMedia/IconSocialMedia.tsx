@@ -15,6 +15,6 @@ export const IconSocialMedia: FunctionComponent<Props> = ({
   label
 }: Props): React.ReactElement => (
   <Link href={link} underline="hover" target="_blank" rel="noopener noreferrer" aria-label={label}>
-    <Icon sx={{ width: 30, height: 30, margin: 0.5 }} color="primary" aria-hidden />
+    <Icon sx={{ width: 30, height: 30, margin: 0.5 }} aria-hidden />
   </Link>
 );

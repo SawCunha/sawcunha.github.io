@@ -18,10 +18,11 @@ Portfólio pessoal construído com React e MUI. Deploy automático via GitHub Ac
 
 ## Cores e tipografia
 
-Escolhidas com as skills [color-and-type](https://github.com/SawCunha/color-and-type). Os valores ficam em `src/configuration/theme/tokens.ts`.
+Escolhidas com as skills [color-and-type](https://github.com/SawCunha/color-and-type). As cores ficam em `src/tokens.css` e os tamanhos de texto em `src/configuration/theme/tokens.ts`.
 
 - **Cores:** combinação nº 32 do volume 2 de *A Dictionary of Color Combinations*, de Sanzo Wada, com o teal da marca (`#80dbd9`).
-- **Fontes:** Zilla Slab (títulos) e Figtree (texto), licença OFL, em `public/fonts`.
+- **Temas:** claro e escuro. Segue o sistema até a pessoa escolher no botão do topo.
+- **Fontes:** Cunha nos títulos, criada para este site ([como foi feita](tools/fonte-cunha/README.md)), e Figtree no texto (licença OFL).
 
 ## Scripts
 

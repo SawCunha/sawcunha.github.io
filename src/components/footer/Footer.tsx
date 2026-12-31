@@ -7,11 +7,11 @@ import { Typography } from '@mui/material';
 export const Footer: FunctionComponent = (): React.ReactElement => (
   <Container>
     <GroupSocialMedia>
-      <Typography color="textPrimary">My social media links:</Typography>
+      <Typography>My social media links:</Typography>
       <GroupIconSocialMedia>
         <SocialLinks />
       </GroupIconSocialMedia>
     </GroupSocialMedia>
-    <Typography color="textPrimary">© Copyright 2026 | SawCunha</Typography>
+    <Typography>© Copyright 2026 | SawCunha</Typography>
   </Container>
 );

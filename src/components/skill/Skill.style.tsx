@@ -1,4 +1,4 @@
-import { Card, styled } from '@mui/material';
+import { Box, Card, styled } from '@mui/material';
 import { color } from '../../configuration/theme';
 
 const GroupSkill = styled(Card)`
@@ -11,4 +11,11 @@ const GroupSkill = styled(Card)`
   padding: 0.75rem 0.5rem;
 `;
 
-export { GroupSkill };
+const IconTile = styled(Box)`
+  padding: 0.375rem;
+  border-radius: 0.625rem;
+  margin-bottom: 0.375rem;
+  background: ${color.iconTile};
+`;
+
+export { GroupSkill, IconTile };

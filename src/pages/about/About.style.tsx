@@ -1,4 +1,5 @@
 import { Box, styled } from '@mui/material';
+import { color } from '../../configuration/theme';
 
 const Container = styled('section')`
   display: flex;
@@ -12,6 +13,7 @@ const GrouText = styled(Box)`
 `;
 
 const SocialGroup = styled(Box)`
+  color: ${color.primaryText};
   display: flex;
   flex-wrap: wrap;
   align-items: center;
