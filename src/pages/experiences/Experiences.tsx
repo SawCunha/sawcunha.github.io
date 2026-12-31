@@ -1,33 +1,32 @@
 import React, { type FunctionComponent } from 'react';
 import { Divider } from '../../components/divider';
 import { allExperiences } from '../../model/Experience';
-import { SubTitle, Text } from '../../components/text';
+import { SubTitle, Text, Title } from '../../components/text';
 import { Container, CurrentBadge, GrouText, Header, TextGroup } from './Experiences.style';
 
 export const Experiences: FunctionComponent = (): React.ReactElement => (
-  <Container elevation={0} id="Experiences">
-    <SubTitle>{allExperiences.title}</SubTitle>
+  <Container id="Experiences">
+    <Title component="h2">{allExperiences.title}</Title>
 
     {allExperiences.experiences.map((experience, index) => (
-      <GrouText key={index} elevation={0}>
+      <GrouText key={index}>
         <Divider
-          marginRight={1}
+          marginRight={2}
           marginLeft={0}
-          width={'0.625rem'}
+          width={'0.25rem'}
           borderRadius={5}
           orientation={'vertical'}
           current={experience.current}
         />
-        <TextGroup elevation={0}>
-          <Header>
-            <SubTitle component="h3">{experience.company}</SubTitle>
-            {experience.current === true && <CurrentBadge label="Atual" size="small" />}
-          </Header>
-          <Text color="textSecondary" sx={{ textAlign: 'left' }}>
-            {experience.role === undefined
-              ? experience.period
-              : `${experience.role} · ${experience.period}`}
-          </Text>
+        <TextGroup>
+          <div>
+            <Header>
+              <SubTitle component="h3">{experience.company}</SubTitle>
+              {experience.current === true && <CurrentBadge label="Atual" size="small" />}
+            </Header>
+            {experience.role !== undefined && <Text color="textSecondary">{experience.role}</Text>}
+            <Text color="textSecondary">{experience.period}</Text>
+          </div>
           <Text>{experience.description}</Text>
         </TextGroup>
       </GrouText>

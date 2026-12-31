@@ -1,18 +1,18 @@
 import React, { type FunctionComponent } from 'react';
 import { Divider } from '../../components/divider';
-import { SubTitle, Text } from '../../components/text';
+import { Title, Text } from '../../components/text';
 import { about } from '../../model/About';
 import { SocialLinks } from '../../components/socialLinks';
 import { Container, GrouText, SocialGroup } from './About.style';
 
 export const About: FunctionComponent = (): React.ReactElement => (
-  <Container elevation={0} id="AboutMe">
-    <SubTitle>{about.title}</SubTitle>
-    <GrouText elevation={0}>
+  <Container id="AboutMe">
+    <Title component="h2">{about.title}</Title>
+    <GrouText>
       <Divider
-        marginRight={1}
+        marginRight={2}
         marginLeft={0}
-        width={'0.625rem'}
+        width={'0.25rem'}
         borderRadius={5}
         orientation={'vertical'}
       />

@@ -1,30 +1,29 @@
 import { styled, Typography } from '@mui/material';
 import type { ElementType } from 'react';
+import { color, type } from '../../configuration/theme';
 
-const Title = styled(Typography)`
-  font-family: 'Montserrat';
-  font-style: normal;
+const Title = styled(Typography)<{ component?: ElementType }>`
+  font-family: ${type.title};
   font-weight: 700;
-  font-size: 2rem;
-  line-height: 2.5rem;
+  font-size: ${type.h2};
+  line-height: 1.1;
+  color: ${color.primary};
 `;
 
 const SubTitle = styled(Typography)<{ component?: ElementType }>`
-  font-family: 'Montserrat';
-  font-style: normal;
-  font-weight: 600;
-  font-size: 1.125rem;
-  line-height: 1.5rem;
+  font-family: ${type.title};
+  font-weight: 700;
+  font-size: ${type.lead};
+  line-height: 1.2;
 `;
 
 const Text = styled(Typography)`
-  font-family: 'Montserrat';
-  font-style: normal;
+  font-family: ${type.text};
   font-weight: 400;
-  font-size: 1rem;
-  line-height: 1.5rem;
-  letter-spacing: 0.04rem;
-  text-align: justify;
+  font-size: ${type.body};
+  line-height: 1.5;
+  max-width: ${type.measure};
+  text-wrap: pretty;
 `;
 
 export { Title, SubTitle, Text };

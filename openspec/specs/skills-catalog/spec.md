@@ -31,14 +31,14 @@ O sistema SHALL agrupar as skills em categorias exibidas na ordem: "Back-end e l
 - **THEN** o teste de dados falha (e o TypeScript rejeita a atribuição)
 
 ### Requirement: Ícones locais, existentes e legíveis
-Todo `skill.icon` SHALL apontar para um arquivo existente em `public/icons/`. Cada ícone SHALL ter contraste mínimo de 3:1 contra o fundo `#00001c` e SHALL ser tratado como decorativo (texto alternativo vazio), pois o nome da skill está visível ao lado.
+Todo `skill.icon` SHALL apontar para um arquivo existente em `public/icons/`. Cada ícone SHALL ter preenchimento ou contorno com contraste mínimo de 3:1 contra o fundo `#0c111d` e SHALL ser tratado como decorativo (texto alternativo vazio), pois o nome da skill está visível ao lado.
 
 #### Scenario: Arquivo existe
 - **WHEN** o teste de dados percorre todas as skills
 - **THEN** todos os caminhos de ícone resolvem para arquivos existentes
 
 #### Scenario: Ícone escuro
-- **WHEN** a cor de marca de um ícone tem contraste inferior a 3:1 contra `#00001c`
+- **WHEN** a cor de marca de um ícone tem contraste inferior a 3:1 contra `#0c111d` e ele não tem contorno claro
 - **THEN** o SVG usa `#D7E5EC` como preenchimento
 
 #### Scenario: Leitor de tela

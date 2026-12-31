@@ -16,6 +16,13 @@ Portfólio pessoal construído com React e MUI. Deploy automático via GitHub Ac
 | Lint/Format | ESLint 10 (flat config), Prettier 3 |
 | Deploy | gh-pages 6, GitHub Actions |
 
+## Cores e tipografia
+
+Escolhidas com as skills [color-and-type](https://github.com/SawCunha/color-and-type). Os valores ficam em `src/configuration/theme/tokens.ts`.
+
+- **Cores:** combinação nº 32 do volume 2 de *A Dictionary of Color Combinations*, de Sanzo Wada, com o teal da marca (`#80dbd9`).
+- **Fontes:** Zilla Slab (títulos) e Figtree (texto), licença OFL, em `public/fonts`.
+
 ## Scripts
 
 ```bash
@@ -33,7 +40,7 @@ yarn deploy      # gh-pages deploy
 - **Presentation** — nome, cargo, bio, @nickname
 - **About** — texto pessoal e links de redes sociais
 - **Experiences** — experiências profissionais, com empresa, cargo e período
-- **Projects** — projetos com tecnologias e links
+- **Projects** — apps em destaque, com tela e link para abrir, e os demais projetos
 - **Skills** — tecnologias agrupadas por categoria
 
 ## Segurança

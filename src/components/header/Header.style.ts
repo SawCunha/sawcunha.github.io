@@ -1,23 +1,19 @@
-import { Container as ContainerMUI, styled } from '@mui/material';
+import { styled } from '@mui/material';
+import { color, pageWidth } from '../../configuration/theme';
 
-const Container = styled(ContainerMUI)`
-  display: flex;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  align-content: center;
-  justify-content: space-evenly;
-  align-items: center;
-
-  position: -webkit-sticky;
+const Bar = styled('header')`
   position: sticky;
   top: 0;
-
-  background-color: ${({ theme }: any) => theme.palette.primary.main};
-
-  @media (min-width: 680px) {
-    padding-left: 6.25rem;
-    padding-right: 0;
-  }
+  z-index: 1;
+  background-color: ${color.lead};
 `;
 
-export { Container };
+const Container = styled('div')`
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: ${pageWidth};
+  margin: 0 auto;
+`;
+
+export { Bar, Container };

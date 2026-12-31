@@ -5,12 +5,19 @@ TBD - created by archiving change update-portfolio-content. Update Purpose after
 
 ## Requirements
 
+### Requirement: Projetos em destaque
+A seção "Projects" SHALL abrir com o grupo "Em destaque", antes dos demais projetos, com Cuidado Todo Dia, Riscaí, Fucim e color-and-type, nesta ordem. Cada cartão SHALL mostrar uma imagem do projeto, nome, frase de apresentação, descrição, tecnologias, um botão para abrir o app ou site e um link para o código no GitHub.
+
+#### Scenario: Destaques primeiro
+- **WHEN** a seção "Projects" é renderizada
+- **THEN** os quatro cartões em destaque aparecem antes do grupo "Outros projetos", cada um com o botão do site e o link do código
+
 ### Requirement: Catálogo de projetos do ecossistema SCOS
 O sistema SHALL exibir, nesta ordem, os projetos SawCunha Open System, SawCunhaOS Flow, SawCunhaOS Foundation, SawCunhaOS BOM e SCOS Workspace, cada um com nome, descrição, tecnologias e link para o repositório público no GitHub.
 
 #### Scenario: Lista completa
 - **WHEN** a seção "Projects" é renderizada
-- **THEN** existem cinco cartões, na ordem definida, e cada link aponta para `https://github.com/SawCunhaOS/<repositório>` (a organização para o primeiro, `SawCunhaOS-Flow`, `SawCunhaOS-Foundation`, `sawcunha-open-system-bom` e `ScosWorkspace` para os demais)
+- **THEN** o grupo "Outros projetos" tem cinco cartões, na ordem definida, e cada link aponta para `https://github.com/SawCunhaOS/<repositório>` (a organização para o primeiro, `SawCunhaOS-Flow`, `SawCunhaOS-Foundation`, `sawcunha-open-system-bom` e `ScosWorkspace` para os demais)
 
 ### Requirement: Conteúdo do projeto Flow
 O sistema SHALL descrever o SawCunhaOS Flow como motor de identidade, organização e governança de acesso para provedores de internet (ISP), em desenvolvimento, e listar as tecnologias Java 25, Spring Boot 4, PostgreSQL, Redis, Keycloak e gRPC.

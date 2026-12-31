@@ -1,4 +1,5 @@
 import { Divider as DividerMUI, type DividerProps, styled } from '@mui/material';
+import { color } from '../../configuration/theme';
 import { DeviceType } from '../../model/types/DeviceType';
 
 interface Props {
@@ -8,10 +9,7 @@ interface Props {
 }
 
 const DividerStyle = styled(DividerMUI)<DividerProps & Props>`
-  background: ${({ $current }) =>
-    $current === true
-      ? 'linear-gradient(180deg, #00f5a0 0%, #00d9f5 100%)'
-      : 'rgba(128, 219, 217, 0.3)'};
+  background: ${({ $current }) => ($current === true ? color.secondary : color.hairline)};
   ${({ $devicetype }) => ($devicetype === DeviceType.MOBILE ? 'margin-left: 0' : '')};
   ${({ $marginTop }) => ($marginTop === undefined ? '' : `margin-top: ${$marginTop}px`)};
 `;

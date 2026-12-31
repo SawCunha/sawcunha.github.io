@@ -5,9 +5,9 @@ import { Container, Name, Office, Nickname } from './PresentationInfo.style';
 
 export const PresentationInfo: FunctionComponent = (): React.ReactElement => (
   <Container elevation={0}>
-    <Name>{presentation.name}</Name>
+    <Name component="h1">{presentation.name}</Name>
     <Office>{presentation.office}</Office>
-    <Text color="textSecondary">{presentation.description}</Text>
+    <Text>{presentation.description}</Text>
     <Nickname>@{presentation.nickname}</Nickname>
   </Container>
 );

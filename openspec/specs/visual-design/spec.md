@@ -1,37 +1,35 @@
 # visual-design Specification
 
 ## Purpose
+
 TBD - created by archiving change portfolio-modernization. Update Purpose after archive.
 
 ## Requirements
 
-### Requirement: Color palette preserved
+### Requirement: Color palette
 
-The visual system SHALL maintain the current color palette:
+The visual system SHALL use combination v2-32 from Sanzo Wada's _A Dictionary of Color Combinations_ (vol. 2, #32, print tone), with the brand teal `#80dbd9` in place of Pale King's Blue. Values live only in `src/configuration/theme/tokens.ts`:
 
-- Background: `#00001c` (very dark navy — current value in Theme.ts)
-- Primary text: `#80dbd9` (teal)
-- Secondary text: `#D7E5EC` (light blue-gray)
-- Accent gradient: `linear-gradient(90deg, #00f5a0 0%, #00d9f5 100%)`
+- Lead `#0c1d43` (navy): header, presentation band and footer
+- Primary `#80dbd9` (brand teal): section titles, icons, chips text, CTA button
+- Secondary `#bc892b` (Khaki): only what is current (badge and divider of current experiences)
+- Background `#0c111d`, surface `#171e2c`, raised surface `#222b3d`, text `#f3eadd`, muted text `#acb8cf` (derived)
 
-#### Scenario: Colors match after redesign
+Gradients between two colors SHALL NOT be used. Text SHALL reach 4.5:1 contrast on the area where it sits.
 
-- **WHEN** the app renders after visual changes
-- **THEN** background is `#00001c`, primary text is `#80dbd9`, secondary text is `#D7E5EC`
+#### Scenario: Colors come from the tokens
 
-### Requirement: Card backgrounds use borders instead of gradients
+- **WHEN** the app renders
+- **THEN** background is `#0c111d`, the presentation band is `#0c1d43`, body text is `#f3eadd`
 
-Skill cards and Project cards SHALL use `background: transparent` with `border: 1px solid rgba(128, 219, 217, 0.15)`. The accent gradient SHALL be reserved for technology chips and interactive CTA buttons only.
+### Requirement: Card backgrounds
 
-#### Scenario: Skill card renders without gradient background
+Project cards SHALL use the `surface` token and Skill cards SHALL be transparent, so dark brand icons keep their contrast. Both use a 1px `hairline` border and no gradient. Technology chips use `surfaceRaised` with teal text; the CTA button is the only area filled with teal.
 
-- **WHEN** the Skills section renders
-- **THEN** each skill card has transparent background with subtle teal border, no gradient fill
+#### Scenario: Cards render without gradient
 
-#### Scenario: Project card renders without gradient background
-
-- **WHEN** the Projects section renders
-- **THEN** each project card has transparent background with subtle teal border; technology chips retain the accent gradient
+- **WHEN** the Skills and Projects sections render
+- **THEN** each card has a flat background with a subtle border
 
 ### Requirement: Skill cards have no star rating
 
@@ -55,28 +53,26 @@ Project cards SHALL display in this order:
 - **WHEN** a Project card renders
 - **THEN** description text appears above the technology chips row
 
-### Requirement: Unified typography
+### Requirement: Typography
 
-All text elements SHALL use `Montserrat` as the sole font family. `Tinos` SHALL be removed entirely. Hierarchy via weight and size only:
+Titles SHALL use `Zilla Slab` 700 and all other text `Figtree`. Both are served from `/fonts` (OFL license files alongside), with no request to Google Fonts. Sizes live in `tokens.ts`:
 
-- Section titles / name: Montserrat 700, ~2rem+
-- Subtitles / card titles: Montserrat 600, 1.125rem
-- Body text: Montserrat 400, 1rem
-- Muted labels (office, nickname): Montserrat 400, 1.1rem or smaller
+- Name: `display`; section titles: `h2`; card, company and category titles: `lead`
+- Body text: `body`, line height 1.5, at most `48ch` (about 66 letters), left aligned, never justified
 
-#### Scenario: No Tinos font renders
+#### Scenario: Fonts are self-hosted
 
 - **WHEN** the page loads
-- **THEN** no element uses font-family Tinos; all text uses Montserrat
+- **THEN** fonts come from `/fonts` and no request goes to `fonts.googleapis.com` or `fonts.gstatic.com`
 
 ### Requirement: Presentation section information hierarchy
 
 The Presentation section SHALL display in this visual priority order:
 
-1. Full name — Montserrat 700, ~2.5rem, highest visual weight
-2. Job title (office) — Montserrat 400, 1.1rem, color `#D7E5EC`
+1. Full name — Zilla Slab 700, `display` size, highest visual weight
+2. Job title (office) — Figtree 500, `lead` size, teal
 3. Bio/description — body text
-4. Nickname — smallest, color `#D7E5EC`, prefixed with `@`
+4. Nickname — smallest, muted text color, prefixed with `@`
 
 #### Scenario: Name is most prominent element
 
@@ -85,12 +81,12 @@ The Presentation section SHALL display in this visual priority order:
 
 ### Requirement: Dividers are subtle
 
-Section dividers SHALL use `background: rgba(128, 219, 217, 0.3)` replacing the full-opacity gradient. Height remains `0.15rem`.
+Sections SHALL be separated by a 1px line in the `hairline` token.
 
 #### Scenario: Dividers render with reduced visual weight
 
-- **WHEN** any section divider renders
-- **THEN** it uses a 30%-opacity teal color, not a full-saturation green-to-cyan gradient
+- **WHEN** two sections follow each other
+- **THEN** a single 1px low-opacity line separates them
 
 ### Requirement: Experiences section consistent with About
 
@@ -99,7 +95,7 @@ The Experiences section SHALL use the same visual structure as About: vertical d
 #### Scenario: Experiences renders multiple items
 
 - **WHEN** the Experiences section renders
-- **THEN** each experience item shows a vertical teal divider on the left and description text on the right, with equal spacing between items
+- **THEN** each experience item shows a vertical divider on the left (gold when current) and description text on the right, with equal spacing between items
 
 #### Scenario: Experiences key prop
 

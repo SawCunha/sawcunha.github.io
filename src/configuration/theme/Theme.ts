@@ -1,34 +1,17 @@
 import { createTheme } from '@mui/material/styles';
+import { color, type } from './tokens';
 
-let theme = createTheme({
+export const theme = createTheme({
   palette: {
-    primary: {
-      main: '#00001c',
-      light: '#80dbd9',
-      dark: '#00002f',
-      contrastText: '#80dbd9'
-    },
-    secondary: {
-      main: '#80dbd9'
-    },
-    text: {
-      primary: '#80dbd9',
-      secondary: '#D7E5EC'
-    }
+    mode: 'dark',
+    primary: { main: color.primary, contrastText: color.onPrimary },
+    secondary: { main: color.secondary, contrastText: color.onSecondary },
+    info: { main: color.primary },
+    background: { default: color.background, paper: color.surface },
+    text: { primary: color.text, secondary: color.textMuted },
+    divider: color.hairline
   },
   typography: {
-    allVariants: {
-      fontFamily: 'Montserrat'
-    }
+    fontFamily: type.text
   }
 });
-
-theme = createTheme(theme, {
-  palette: {
-    info: {
-      main: theme.palette.secondary.main
-    }
-  }
-});
-
-export { theme };
