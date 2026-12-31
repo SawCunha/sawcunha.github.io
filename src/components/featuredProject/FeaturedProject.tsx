@@ -1,4 +1,5 @@
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import type { FeaturedProject as FeaturedProjectM } from '../../model/Project';
 import { Chip, GroupChip } from '../project/Project.style';
 import { SubTitle, Text } from '../text';

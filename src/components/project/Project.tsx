@@ -1,4 +1,5 @@
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import { SubTitle, Text } from '../text';
 import { ProjectCard, GroupChip, Chip, Link, Title } from './Project.style';
 import OpenInNewIcon from '@mui/icons-material/OpenInNew';

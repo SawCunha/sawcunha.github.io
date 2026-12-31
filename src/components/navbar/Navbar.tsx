@@ -1,4 +1,5 @@
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import { Container, Link } from './Navbar.styles';
 
 export const Navbar: FunctionComponent = (): React.ReactElement => (

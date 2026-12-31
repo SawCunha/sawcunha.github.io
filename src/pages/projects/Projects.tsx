@@ -1,4 +1,5 @@
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import { FeaturedProject } from '../../components/featuredProject';
 import { Project } from '../../components/project';
 import { SubTitle, Title } from '../../components/text';

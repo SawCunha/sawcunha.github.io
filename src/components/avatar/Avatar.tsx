@@ -1,5 +1,6 @@
 import { Avatar as AvatarMUI } from '@mui/material';
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 
 interface Props {
   altAvatar: string;

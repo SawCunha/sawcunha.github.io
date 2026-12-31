@@ -1,4 +1,5 @@
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import { Footer } from '../../components/footer';
 import { Header } from '../../components/header';
 import { About } from '../about';

@@ -1,4 +1,5 @@
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import { Divider } from '../../components/divider';
 import { Title, Text } from '../../components/text';
 import { about } from '../../model/About';

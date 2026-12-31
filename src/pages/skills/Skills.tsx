@@ -1,4 +1,5 @@
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import { Skill as SkillUI } from '../../components/skill';
 import { SubTitle, Title } from '../../components/text';
 import { type Skill, skillCategories, skills } from '../../model/Skill';

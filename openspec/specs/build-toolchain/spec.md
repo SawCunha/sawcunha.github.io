@@ -38,13 +38,22 @@ No dependency SHALL have a known CVE at severity high or critical after migratio
 - **WHEN** `yarn audit` is run after migration
 - **THEN** zero high or critical severity vulnerabilities are reported
 
-### Requirement: TypeScript 6 pinned
+### Requirement: Node LTS
 
-`package.json` SHALL specify `"typescript": "^6.0.3"` (not `*`). `tsconfig.json` SHALL use `"moduleResolution": "bundler"`, `"target": "ES2020"`, `"module": "ESNext"`. All type errors SHALL be resolved.
+The project SHALL run on the Node LTS named in `.nvmrc` (26). Both workflows SHALL read the version from that file and run lint, typecheck, tests and build.
+
+#### Scenario: Same Node everywhere
+
+- **WHEN** the PR or the release workflow runs
+- **THEN** it uses the version in `.nvmrc`
+
+### Requirement: TypeScript 7 with the TypeScript 6 API for ESLint
+
+`tsc` SHALL come from TypeScript 7, installed as `@typescript/native`. While typescript-eslint does not support TypeScript 7, `typescript` SHALL be the alias `npm:@typescript/typescript6`. `tsconfig.json` SHALL use `"moduleResolution": "bundler"`, `"target": "ES2020"`, `"module": "ESNext"`. All type errors SHALL be resolved.
 
 #### Scenario: Type check passes
 
-- **WHEN** `tsc --noEmit` is run
+- **WHEN** `yarn typecheck` is run
 - **THEN** zero type errors are reported
 
 ### Requirement: ESLint flat config

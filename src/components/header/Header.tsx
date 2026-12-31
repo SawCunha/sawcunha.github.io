@@ -1,4 +1,5 @@
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import { Avatar } from '../avatar';
 import { Navbar } from '../navbar';
 import { ThemeToggle } from '../themeToggle';

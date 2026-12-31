@@ -1,4 +1,5 @@
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import { Container, GroupSocialMedia, GroupIconSocialMedia } from './Footer.style';
 
 import { SocialLinks } from '../socialLinks';

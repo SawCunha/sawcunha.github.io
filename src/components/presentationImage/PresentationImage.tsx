@@ -1,5 +1,6 @@
 import { Box } from '@mui/material';
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import { Container } from './PresentationImage.style';
 
 export const PresentationImage: FunctionComponent = (): React.ReactElement => (
