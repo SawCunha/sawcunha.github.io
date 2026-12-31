@@ -1,4 +1,5 @@
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import type { DeviceType } from '../../model/types/DeviceType';
 import { getDeviceType } from '../../utils/TypeDevice';
 import { DividerStyle } from './Divider.style';

@@ -1,41 +1,43 @@
-import { Grid, styled, Paper, Button as ButtonMUI } from '@mui/material';
+import { Box, Link, styled } from '@mui/material';
+import { color, type } from '../../configuration/theme';
 
-const Container = styled(Paper)`
+const Container = styled('section')`
   display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-content: flex-start;
-  justify-content: space-between;
-  align-items: center;
-
-  width: 85%;
-  height: inherit;
-
-  background-color: transparent;
-
-  margin-top: 1.5625rem;
-  margin-bottom: 1.5625rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
 `;
 
-const GridProjects = styled(Grid)`
-  height: inherit;
-  justify-content: center;
-  align-items: stretch;
-
-  background-color: transparent;
-  margin-bottom: 1.5625rem;
-`;
-
-const GridButton = styled(Grid)`
+const GridFeatured = styled(Box)`
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 1rem;
   width: 100%;
-  display: flex;
-  justify-content: center;
+  margin-bottom: 1rem;
 `;
 
-const Button = styled(ButtonMUI)`
-  background: linear-gradient(90deg, #00f5a0 0%, #00d9f5 100%);
+const GridProjects = styled(Box)`
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+  width: 100%;
+`;
+
+const Button = styled(Link)`
+  display: inline-flex;
+  align-items: center;
+  background: ${color.action};
+  color: ${color.onFill};
+  font-family: ${type.text};
+  font-size: 1rem;
+  font-weight: 700;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.25rem;
   border-radius: 0.375rem;
-  position: inherit;
+
+  &:hover {
+    background: ${color.actionHover};
+  }
 `;
 
-export { Container, GridProjects, GridButton, Button };
+export { Container, GridFeatured, GridProjects, Button };

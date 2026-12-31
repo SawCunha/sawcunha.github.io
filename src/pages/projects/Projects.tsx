@@ -1,14 +1,22 @@
-import { Link } from '@mui/material';
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
+import { FeaturedProject } from '../../components/featuredProject';
 import { Project } from '../../components/project';
-import { SubTitle } from '../../components/text';
-import { type Project as ProjectM, projects } from '../../model/Project';
-import { Container, GridProjects, GridButton, Button } from './Projects.style';
+import { SubTitle, Title } from '../../components/text';
+import { featuredProjects, type Project as ProjectM, projects } from '../../model/Project';
+import { Container, GridFeatured, GridProjects, Button } from './Projects.style';
 
 export const Projects: FunctionComponent = (): React.ReactElement => (
-  <Container elevation={0} id="Projects">
-    <SubTitle>Projects</SubTitle>
-    <GridProjects container spacing={1}>
+  <Container id="Projects">
+    <Title component="h2">Projects</Title>
+    <SubTitle component="h3">Em destaque</SubTitle>
+    <GridFeatured>
+      {featuredProjects.map((project) => (
+        <FeaturedProject key={project.name} project={project} />
+      ))}
+    </GridFeatured>
+    <SubTitle component="h3">Outros projetos</SubTitle>
+    <GridProjects>
       {projects.map((project: ProjectM) => (
         <Project
           key={project.name}
@@ -19,10 +27,12 @@ export const Projects: FunctionComponent = (): React.ReactElement => (
         />
       ))}
     </GridProjects>
-    <GridButton>
-      <Link href="https://github.com/SawCunha?tab=repositories" target="_blank" underline="hover">
-        <Button>SEE ALL PROJECTS</Button>
-      </Link>
-    </GridButton>
+    <Button
+      href="https://github.com/SawCunha?tab=repositories"
+      target="_blank"
+      rel="noopener noreferrer"
+      underline="none">
+      SEE ALL PROJECTS
+    </Button>
   </Container>
 );

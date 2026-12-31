@@ -1,4 +1,5 @@
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import { socialLinks } from '../../model/SocialLink';
 import { IconSocialMedia } from '../icon/socicalMedia';
 

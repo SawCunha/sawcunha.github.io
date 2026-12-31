@@ -1,60 +1,41 @@
-import { Box, Chip, Paper, styled } from '@mui/material';
+import { Box, Chip, styled } from '@mui/material';
+import { color } from '../../configuration/theme';
 
-const Container = styled(Paper)`
+const Container = styled('section')`
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap;
-  align-content: flex-start;
-  justify-content: space-around;
   align-items: flex-start;
-
-  width: 85%;
-  height: 100%;
-
-  background-color: transparent;
-
-  margin-top: 1.5625rem;
-  margin-bottom: 1.5625rem;
+  gap: 2rem;
 `;
 
-const GrouText = styled(Paper)`
+const GrouText = styled(Box)`
   display: flex;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  align-content: flex-start;
-  justify-content: space-around;
-  align-items: flex-start;
-
-  width: 100%;
-  height: 100%;
-  margin-top: 0.9375rem;
-  background-color: transparent;
 `;
 
 const CurrentBadge = styled(Chip)`
-  background: linear-gradient(90deg, #00f5a0 0%, #00d9f5 100%);
-  color: #1f2626;
-  height: 1.25rem;
-  font-size: 0.6875rem;
-  font-weight: 600;
+  background: ${color.secondary};
+  color: ${color.onFill};
+  height: 1.375rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
   border-radius: 0.25rem;
 `;
 
 const Header = styled(Box)`
   display: flex;
-  flex-direction: row;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.25rem 0.75rem;
-  margin-bottom: 0.375rem;
+  margin-bottom: 0.25rem;
 `;
 
-const TextGroup = styled(Paper)`
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  background-color: transparent;
-  width: 100%;
+const TextGroup = styled(Box)`
+  display: grid;
+  gap: 0.75rem 2rem;
+
+  @media (min-width: 900px) {
+    grid-template-columns: 19rem 1fr;
+  }
 `;
 
 export { Container, GrouText, CurrentBadge, Header, TextGroup };

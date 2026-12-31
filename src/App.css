@@ -4,3 +4,8 @@ body,
 .App {
   height: inherit;
 }
+
+/* O cabeçalho é fixo: sem isto ele cobre o título da seção ao navegar. */
+[id] {
+  scroll-margin-top: 6rem;
+}

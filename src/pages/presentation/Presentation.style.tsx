@@ -1,27 +1,20 @@
-import { Paper, styled } from '@mui/material';
-import { DeviceType } from '../../model/types/DeviceType';
+import { styled } from '@mui/material';
+import { color, pageWidth } from '../../configuration/theme';
 
-interface Props {
-  $devicetype: DeviceType;
-}
-
-const Container = styled(Paper)<Props>`
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-content: flex-start;
-  justify-content: space-between;
-  align-items: center;
-
-  width: 85%;
-  height: inherit;
-
-  background-color: transparent;
-
-  margin-top: 1.5625rem;
-  margin-bottom: 1.5625rem;
-
-  ${({ $devicetype }) => ($devicetype === DeviceType.MOBILE ? 'justify-content: center;' : '')};
+const Band = styled('div')`
+  background-color: ${color.lead};
 `;
 
-export { Container };
+const Container = styled('section')`
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+
+  width: ${pageWidth};
+  margin: 0 auto;
+  padding: 2.5rem 0 3.5rem;
+`;
+
+export { Band, Container };

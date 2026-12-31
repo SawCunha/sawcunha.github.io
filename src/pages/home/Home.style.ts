@@ -1,22 +1,20 @@
-import { styled, Container as ContainerMUI } from '@mui/material';
+import { styled } from '@mui/material';
+import { color, pageWidth } from '../../configuration/theme';
 
 const Container = styled('div')`
-  background-color: ${({ theme }: any) => theme.palette.primary.main};
-  width: auto;
-  height: inherit;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  background-color: ${color.background};
 `;
 
-const GroupHome = styled(ContainerMUI)`
-  background-color: transparent;
-  width: auto;
-  height: inherit;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
+const Sections = styled('main')`
+  > section {
+    width: ${pageWidth};
+    margin: 0 auto;
+    padding: 3rem 0;
+  }
+
+  > section + section {
+    border-top: 1px solid ${color.hairline};
+  }
 `;
 
-export { Container, GroupHome };
+export { Container, Sections };

@@ -1,11 +1,6 @@
 import { Paper, styled } from '@mui/material';
-import { DeviceType } from '../../model/types/DeviceType';
 
-interface Props {
-  $devicetype: DeviceType;
-}
-
-const Container = styled(Paper)<Props>`
+const Container = styled(Paper)`
   display: flex;
   justify-content: flex-start;
   align-items: flex-start;
@@ -13,11 +8,9 @@ const Container = styled(Paper)<Props>`
   flex-direction: column;
 
   max-width: 25rem;
-  margin: 1.5625rem 0 1.5625rem 1.875rem;
+  margin: 0;
 
-  background-color: transparent;
-
-  ${({ $devicetype }) => ($devicetype === DeviceType.MOBILE ? 'margin: 0;' : '')};
+  background: transparent;
 `;
 
 export { Container };

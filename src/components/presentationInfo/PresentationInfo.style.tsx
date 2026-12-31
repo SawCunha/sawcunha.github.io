@@ -1,42 +1,40 @@
 import { Paper, styled, Typography } from '@mui/material';
+import type { ElementType } from 'react';
+import { color, type } from '../../configuration/theme';
 
 const Container = styled(Paper)`
   display: flex;
-  justify-content: flex-start;
-  align-items: flex-start;
-  align-content: flex-start;
   flex-direction: column;
+  align-items: flex-start;
 
-  max-width: 25rem;
-  margin: 1.5625rem 1.875rem 1.5625rem 0;
+  max-width: 30rem;
 
-  background-color: transparent;
+  background: transparent;
+  color: ${color.onLead};
 `;
 
-const Name = styled(Typography)`
-  font-family: 'Montserrat';
+const Name = styled(Typography)<{ component?: ElementType }>`
+  font-family: ${type.title};
   font-weight: 700;
-  font-size: 2.5rem;
-  line-height: 3rem;
-  color: #80dbd9;
+  font-size: ${type.display};
+  line-height: 1.21;
+  color: ${color.onLead};
 `;
 
 const Office = styled(Typography)`
-  font-family: 'Montserrat';
-  font-weight: 400;
-  font-size: 1.1rem;
-  line-height: 1.6rem;
-  color: #d7e5ec;
+  font-family: ${type.text};
+  font-weight: 500;
+  font-size: ${type.lead};
+  line-height: 1.45;
+  color: ${color.onLeadAccent};
   margin-bottom: 0.75rem;
 `;
 
 const Nickname = styled(Typography)`
-  font-family: 'Montserrat';
-  font-weight: 400;
-  font-size: 0.875rem;
-  color: #d7e5ec;
-  opacity: 0.7;
-  margin-top: 0.5rem;
+  font-family: ${type.text};
+  font-size: ${type.caption};
+  color: ${color.onLeadMuted};
+  margin-top: 0.75rem;
 `;
 
 export { Container, Name, Office, Nickname };

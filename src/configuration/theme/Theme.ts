@@ -1,34 +1,24 @@
 import { createTheme } from '@mui/material/styles';
+import { color, type } from './tokens';
 
-let theme = createTheme({
+const fill = (main: string, contrastText: string): Record<string, string> => ({
+  main,
+  light: main,
+  dark: main,
+  contrastText
+});
+
+/** As cores são variáveis CSS: trocar data-theme no <html> troca o tema sem renderizar de novo. */
+export const theme = createTheme({
+  cssVariables: { nativeColor: true },
   palette: {
-    primary: {
-      main: '#00001c',
-      light: '#80dbd9',
-      dark: '#00002f',
-      contrastText: '#80dbd9'
-    },
-    secondary: {
-      main: '#80dbd9'
-    },
-    text: {
-      primary: '#80dbd9',
-      secondary: '#D7E5EC'
-    }
+    primary: { ...fill(color.primaryText, color.background), main: color.primaryText },
+    secondary: { ...fill(color.secondary, color.onFill), main: color.secondary },
+    background: { default: color.background, paper: color.card },
+    text: { primary: color.text, secondary: color.textMuted },
+    divider: color.hairline
   },
   typography: {
-    allVariants: {
-      fontFamily: 'Montserrat'
-    }
+    fontFamily: type.text
   }
 });
-
-theme = createTheme(theme, {
-  palette: {
-    info: {
-      main: theme.palette.secondary.main
-    }
-  }
-});
-
-export { theme };

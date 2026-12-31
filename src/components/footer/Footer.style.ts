@@ -1,6 +1,9 @@
-import { Box, Container as ContainerMUI, styled } from '@mui/material';
+import { Box, styled } from '@mui/material';
+import { color } from '../../configuration/theme';
 
-const Container = styled(ContainerMUI)`
+const Container = styled('footer')`
+  background-color: ${color.lead};
+  color: ${color.onLead};
   display: flex;
   flex-direction: column;
   flex-wrap: nowrap;
@@ -23,6 +26,7 @@ const GroupSocialMedia = styled(Box)`
 `;
 
 const GroupIconSocialMedia = styled(Box)`
+  color: ${color.onLeadAccent};
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;

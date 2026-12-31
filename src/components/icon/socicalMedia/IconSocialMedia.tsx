@@ -1,6 +1,7 @@
 import type { SvgIconTypeMap } from '@mui/material';
 import type { OverridableComponent } from '@mui/material/OverridableComponent';
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import { Link } from './IconSocialMedia.style';
 
 interface Props {
@@ -15,6 +16,6 @@ export const IconSocialMedia: FunctionComponent<Props> = ({
   label
 }: Props): React.ReactElement => (
   <Link href={link} underline="hover" target="_blank" rel="noopener noreferrer" aria-label={label}>
-    <Icon sx={{ width: 30, height: 30, margin: 0.5 }} color="secondary" aria-hidden />
+    <Icon sx={{ width: 30, height: 30, margin: 0.5 }} aria-hidden />
   </Link>
 );

@@ -2,13 +2,21 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { allExperiences } from './Experience';
-import { projects } from './Project';
+import { featuredProjects, projects } from './Project';
 import { skillCategories, skills } from './Skill';
 
 describe('conteúdo do portfólio', () => {
   it('todo ícone de skill existe em public/', () => {
     const missing = skills.filter((s) => !existsSync(join(process.cwd(), 'public', s.icon)));
     expect(missing.map((s) => s.icon)).toEqual([]);
+  });
+
+  it('todo projeto em destaque tem imagem em public/ e links https', () => {
+    for (const p of featuredProjects) {
+      expect(existsSync(join(process.cwd(), 'public', p.image)), p.image).toBe(true);
+      expect(p.site.startsWith('https://'), p.site).toBe(true);
+      expect(p.url.startsWith('https://github.com/'), p.url).toBe(true);
+    }
   });
 
   it('toda skill tem categoria listada em skillCategories', () => {

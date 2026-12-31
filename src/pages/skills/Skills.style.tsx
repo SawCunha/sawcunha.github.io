@@ -1,33 +1,21 @@
-import { Box, Grid, styled, Paper } from '@mui/material';
+import { Box, styled } from '@mui/material';
 
-const Container = styled(Paper)`
+const Container = styled('section')`
   display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-content: flex-start;
-  justify-content: space-between;
-  align-items: center;
-
-  width: 85%;
-  height: inherit;
-
-  background-color: transparent;
-
-  margin-top: 1.5625rem;
-  margin-bottom: 1.5625rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.75rem;
 `;
 
 const CategoryGroup = styled(Box)`
   width: 100%;
-  margin-top: 0.9375rem;
 `;
 
-const GridSkills = styled(Grid)`
-  height: inherit;
-  justify-content: center;
-
-  background-color: transparent;
-  margin-bottom: 1.5625rem;
+const GridSkills = styled(Box)`
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.75rem;
 `;
 
 export { CategoryGroup, Container, GridSkills };

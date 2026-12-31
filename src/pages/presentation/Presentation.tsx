@@ -1,17 +1,14 @@
-import React, { type FunctionComponent } from 'react';
+import type React from 'react';
+import type { FunctionComponent } from 'react';
 import { PresentationImage } from '../../components/presentationImage';
 import { PresentationInfo } from '../../components/presentationInfo';
-import type { DeviceType } from '../../model/types/DeviceType';
-import { getDeviceType } from '../../utils/TypeDevice';
-import { Container } from './Presentation.style';
+import { Band, Container } from './Presentation.style';
 
-export const Presentation: FunctionComponent = (): React.ReactElement => {
-  const deviceType: DeviceType = getDeviceType();
-
-  return (
-    <Container elevation={0} id="Presentation" $devicetype={deviceType}>
+export const Presentation: FunctionComponent = (): React.ReactElement => (
+  <Band>
+    <Container id="Presentation">
       <PresentationInfo />
       <PresentationImage />
     </Container>
-  );
-};
+  </Band>
+);
